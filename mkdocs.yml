@@ -30,6 +30,14 @@ extra_css:
 extra_javascript:
   - https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js
 
+# Website Analytics Platform SDK. Values are public identifiers (never credentials) supplied at build time; when they are
+# empty the override renders nothing, so local `mkdocs serve` and forks are unaffected.
+extra:
+  wap:
+    site_key: !ENV [WAP_SITE_KEY, ""]
+    base_url: !ENV [WAP_BASE_URL, ""]
+    consent: !ENV [WAP_CONSENT, "cookieless"]
+
 plugins:
   - search
   - redirects:

@@ -25,4 +25,8 @@ jobs:
       - run: pip install mkdocs-material mkdocs-redirects
 
       - run: mkdocs gh-deploy --force
+        env:
+          WAP_SITE_KEY: ${{ vars.WAP_SITE_KEY }}   # public site key from the platform (Website Configuration)
+          WAP_BASE_URL: ${{ vars.WAP_BASE_URL }}   # e.g. https://analytics.example.com
+          WAP_CONSENT: ${{ vars.WAP_CONSENT || 'cookieless' }}
 
