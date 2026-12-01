@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{#- Website Analytics Platform SDK: asynchronous, consent-aware, no change to page content. Rendered only when configured. -#}
+{% block scripts %}
+  {{ super() }}
+  {% if config.extra.wap and config.extra.wap.site_key and config.extra.wap.base_url %}
+  <script async src="{{ config.extra.wap.base_url }}/sdk/wap.min.js"
+          data-site="{{ config.extra.wap.site_key }}"
+          data-endpoint="{{ config.extra.wap.base_url }}/api/v1/collect"
+          data-profile="building-blocks"
+          data-consent="{{ config.extra.wap.consent or 'cookieless' }}"
+          data-search="input[data-md-component='search-query']"
+          data-siblings="ibm.github.io"></script>
+  {% endif %}
+{% endblock %}
