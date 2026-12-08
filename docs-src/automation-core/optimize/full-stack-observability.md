@@ -262,6 +262,13 @@ Instana continuously builds and updates a graph of all services and their depend
 
 ## Assets
 
+### Demo Videos
+
+| Video Title | Description | Link |
+|-------------|-------------|------|
+| **Introduction to Full-Stack Application Observability with IBM Instana** | Overview of key features, automated instrumentation, and AI-powered root-cause analysis | [▶️ Watch on YouTube](https://www.youtube.com/watch?v=8SZwr_RGhNc) |
+| **Full-Stack Application Observability Demo** | Walkthrough of automated observability workflows, metrics diagnosis, and incident analysis | [▶️ Watch on YouTube](https://www.youtube.com/watch?v=DR2nffIXiPE&t=2s) |
+
 ### Bob Artifacts
 
 Accelerate full-stack application observability directly inside IBM Bob using dedicated pre-configured modes and skills:
@@ -270,6 +277,7 @@ Accelerate full-stack application observability directly inside IBM Bob using de
 |:---|:---|:---|
 | **Bob Modes** | Custom agent personas tailored for automated observability workflows, topology exploration, and Instana incident analysis | [📥 `application-observability.zip`](https://github.com/ibm-self-serve-assets/building-blocks/blob/main/automation/optimize/full-stack-application-observability/bob-modes/application-observability.zip) |
 | **Bob Skills** | Task-specific skill packages providing Bob with domain expertise for IBM Instana integration, metrics diagnosis, and trace correlation | [📥 `application-observability.zip`](https://github.com/ibm-self-serve-assets/building-blocks/blob/main/automation/optimize/full-stack-application-observability/bob-skills/application-observability.zip) |
+| **Bob Skills** | Task-specific skill for IBM Instana integration, metrics diagnosis, and trace correlation | [📖 `Application Observability: Instana`](https://github.com/ibm-self-serve-assets/building-blocks/blob/main/ibm-bob/skills/application-observability-instana-bob/SKILL.md) |
 
 !!! tip "Quick Setup"
     Download and extract the zip packages into your `.bob/modes` and `.bob/skills` directories (either globally in `~/.bob/` or within your project root) to immediately enable Observability & Performance capabilities in your Bob assistant.
