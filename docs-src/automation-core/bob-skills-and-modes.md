@@ -37,8 +37,8 @@ Each Skill for IBM Building Blocks often aligns with an IBM product but not alwa
       <tr>
         <td><div class="skill-subgroup"><img src="../../ibm-bob/skills/images/optimize.png" alt="" class="title-icon"><span>Secure</span></div></td>
         <td>
-            <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/ibm-bob/skills/non-human-identity-vault/SKILL.md">Non-human Identity: Vault</a>
-            <br>Coming soon</p>
+            <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/tree/main/ibm-bob/skills/non-human-identity-vault">Non-human Identity using IBM Verify</a>
+            <br>Centralize identity governance, access control, and secrets management for machine workloads and automated systems using IBM Verify.</p>
             <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/automation/secure/application-risk-and-continuous-compliance/bob-skills/automated-resilience-concert.zip">Application Risk & Continuous Compliance</a>
             <br>Unified Vulnerability and Certificate Intelligence via IBM Concert.</p>
             <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/automation/secure/cryptographic-and-quantum-safe-readiness/bob-skills/skills.zip">Cryptographic & Quantum-Safe Readiness</a>
@@ -50,6 +50,10 @@ Each Skill for IBM Building Blocks often aligns with an IBM product but not alwa
         <td>
             <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/ibm-bob/skills/automated-resource-mgmt-turbonomic/SKILL.md">Automated Resource Management (ARM): Turbonomic</a>
             <br>Automates application resource management at scale with the precision required to assure application performance. It continuously analyzes and optimizes compute, storage, and network resources in real time, helping organizations improve application resiliency, maximize infrastructure utilization, reduce operational costs, and ensure applications always receive the resources.</p>
+            <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/ibm-bob/skills/application-observability-instana-bob/SKILL.md">Application Observability: Instana</a>
+            <br>Connect Bob with the Instana MCP server for automated, real-time visibility across every tier of hybrid applications.</p>
+            <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/tree/main/ibm-bob/skills/tech-financial-mgmt-finOps">Technology Financial Management & FinOps</a>
+            <br>Maximize Cloud Value Through FinOps with IBM Apptio.</p>
             <p><a href="https://github.com/ibm-self-serve-assets/building-blocks/blob/main/automation/optimize/full-stack-application-observability/bob-skills/application-observability.zip">Full-Stack Application Observability</a>
             <br>Connect Bob with the Instana MCP server for automated, real-time visibility across every tier of hybrid applications.</p>
         </td>
